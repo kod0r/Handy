@@ -477,6 +477,10 @@
         "label": "实验性功能",
         "description": "启用仍在开发中的实验性功能。"
       },
+      "squareCorners": {
+        "label": "方角",
+        "description": "将所有界面表面显示为锐利的方角，而不是圆角。"
+      },
       "lazyStreamClose": {
         "label": "在转录之间保持麦克风开启",
         "description": "录音停止后保持麦克风流开启30秒，减少连续转录时的延迟。激活时可能会降低蓝牙音频质量。"
@@ -980,10 +984,6 @@
       "light": "浅色",
       "dark": "深色"
     }
-  },
-  "squareCorners": {
-    "label": "方角",
-    "description": "将所有界面表面显示为锐利的方角，而不是圆角。"
   },
   "overlay": {
     "transcribing": "正在转录...",

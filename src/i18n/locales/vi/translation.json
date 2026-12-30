@@ -477,6 +477,10 @@
         "label": "Tính năng thử nghiệm",
         "description": "Bật các tính năng thử nghiệm đang trong quá trình phát triển."
       },
+      "squareCorners": {
+        "label": "Góc Vuông",
+        "description": "Hiển thị mọi bề mặt giao diện với các góc vuông sắc cạnh thay vì bo tròn."
+      },
       "lazyStreamClose": {
         "label": "Giữ micro mở giữa các lần phiên âm",
         "description": "Giữ luồng micro mở trong 30 giây sau khi dừng ghi âm, giảm độ trễ khi phiên âm liên tiếp. Có thể làm giảm chất lượng âm thanh Bluetooth khi đang hoạt động."
@@ -980,10 +984,6 @@
       "light": "Sáng",
       "dark": "Tối"
     }
-  },
-  "squareCorners": {
-    "label": "Góc Vuông",
-    "description": "Hiển thị mọi bề mặt giao diện với các góc vuông sắc cạnh thay vì bo tròn."
   },
   "overlay": {
     "transcribing": "Đang chuyển đổi...",

@@ -477,6 +477,10 @@
         "label": "Recursos Experimentais",
         "description": "Ativar recursos experimentais que ainda estão em desenvolvimento."
       },
+      "squareCorners": {
+        "label": "Cantos quadrados",
+        "description": "Exibe todas as superfícies da interface com cantos retos em vez de arredondados."
+      },
       "lazyStreamClose": {
         "label": "Manter microfone aberto entre transcrições",
         "description": "Mantém o fluxo do microfone aberto por 30 segundos após parar a gravação, reduzindo a latência em transcrições consecutivas. Pode degradar a qualidade do áudio Bluetooth enquanto ativo."
@@ -980,10 +984,6 @@
       "light": "Claro",
       "dark": "Escuro"
     }
-  },
-  "squareCorners": {
-    "label": "Cantos quadrados",
-    "description": "Exibe todas as superfícies da interface com cantos retos em vez de arredondados."
   },
   "overlay": {
     "transcribing": "Transcrevendo...",

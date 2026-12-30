@@ -26,8 +26,8 @@ export const SquareCorners: React.FC<SquareCornersProps> = React.memo(
         checked={enabled}
         onChange={handleChange}
         isUpdating={isUpdating("square_corners")}
-        label={t("squareCorners.label")}
-        description={t("squareCorners.description")}
+        label={t("settings.advanced.squareCorners.label")}
+        description={t("settings.advanced.squareCorners.description")}
         descriptionMode={descriptionMode}
         grouped={grouped}
       />

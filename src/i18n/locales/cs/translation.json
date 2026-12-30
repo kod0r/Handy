@@ -477,6 +477,10 @@
         "label": "Experimentální funkce",
         "description": "Povolit experimentální funkce, které jsou stále ve vývoji."
       },
+      "squareCorners": {
+        "label": "Hranaté rohy",
+        "description": "Vykreslí všechny plochy rozhraní s ostrými čtvercovými rohy místo zaoblených."
+      },
       "lazyStreamClose": {
         "label": "Ponechat mikrofon zapnutý mezi přepisy",
         "description": "Ponechá stream mikrofonu otevřený po dobu 30 sekund po zastavení nahrávání, čímž se sníží latence při opakovaném přepisu. Může zhoršit kvalitu zvuku Bluetooth."
@@ -980,10 +984,6 @@
       "light": "Světlý",
       "dark": "Tmavý"
     }
-  },
-  "squareCorners": {
-    "label": "Hranaté rohy",
-    "description": "Vykreslí všechny plochy rozhraní s ostrými čtvercovými rohy místo zaoblených."
   },
   "overlay": {
     "transcribing": "Přepisuji...",

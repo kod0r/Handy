@@ -477,6 +477,10 @@
         "label": "Experimentele functies",
         "description": "Schakel experimentele functies in die nog in ontwikkeling zijn."
       },
+      "squareCorners": {
+        "label": "Rechte hoeken",
+        "description": "Alle interface-oppervlakken weergeven met scherpe, rechte hoeken in plaats van afgeronde."
+      },
       "lazyStreamClose": {
         "label": "Microfoon openhouden tussen transcripties",
         "description": "Houdt de microfoonstream tot 30 seconden open nadat een opname stopt. Dit vermindert de vertraging bij opeenvolgende opnames, maar kan de Bluetooth-audiokwaliteit tijdelijk verminderen."
@@ -980,10 +984,6 @@
       "light": "Licht",
       "dark": "Donker"
     }
-  },
-  "squareCorners": {
-    "label": "Rechte hoeken",
-    "description": "Alle interface-oppervlakken weergeven met scherpe, rechte hoeken in plaats van afgeronde."
   },
   "overlay": {
     "transcribing": "Transcriberen...",

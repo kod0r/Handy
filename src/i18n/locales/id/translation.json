@@ -477,6 +477,10 @@
         "label": "Fitur Eksperimental",
         "description": "Aktifkan fitur eksperimental yang masih dalam pengembangan."
       },
+      "squareCorners": {
+        "label": "Sudut Persegi",
+        "description": "Tampilkan semua permukaan antarmuka dengan sudut tajam dan persegi alih-alih membulat."
+      },
       "lazyStreamClose": {
         "label": "Biarkan Mikrofon Tetap Aktif di Antara Transkripsi",
         "description": "Membiarkan aliran mikrofon tetap terbuka selama 30 detik setelah perekaman berhenti untuk mengurangi latensi pada transkripsi beruntun. Dapat menurunkan kualitas audio Bluetooth saat aktif."
@@ -980,10 +984,6 @@
       "light": "Terang",
       "dark": "Gelap"
     }
-  },
-  "squareCorners": {
-    "label": "Sudut Persegi",
-    "description": "Tampilkan semua permukaan antarmuka dengan sudut tajam dan persegi alih-alih membulat."
   },
   "overlay": {
     "transcribing": "Mentranskripsikan...",

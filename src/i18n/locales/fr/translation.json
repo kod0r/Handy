@@ -477,6 +477,10 @@
         "label": "Fonctionnalités Expérimentales",
         "description": "Activer les fonctionnalités expérimentales encore en développement."
       },
+      "squareCorners": {
+        "label": "Coins carrés",
+        "description": "Affiche toutes les surfaces de l'interface avec des coins nets et carrés au lieu de coins arrondis."
+      },
       "lazyStreamClose": {
         "label": "Garder le micro ouvert entre les transcriptions",
         "description": "Maintient le flux du microphone ouvert pendant 30 secondes après l'arrêt de l'enregistrement, réduisant la latence pour les transcriptions consécutives. Peut dégrader la qualité audio Bluetooth."
@@ -980,10 +984,6 @@
       "light": "Clair",
       "dark": "Sombre"
     }
-  },
-  "squareCorners": {
-    "label": "Coins carrés",
-    "description": "Affiche toutes les surfaces de l'interface avec des coins nets et carrés au lieu de coins arrondis."
   },
   "overlay": {
     "transcribing": "Transcription...",

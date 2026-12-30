@@ -477,6 +477,10 @@
         "label": "Kísérleti funkciók",
         "description": "A még fejlesztés alatt álló kísérleti funkciók engedélyezése."
       },
+      "squareCorners": {
+        "label": "Szögletes sarkok",
+        "description": "Az összes felületet éles, szögletes sarkokkal jeleníti meg a lekerekítettek helyett."
+      },
       "lazyStreamClose": {
         "label": "Mikrofon nyitva tartása átírások között",
         "description": "A felvétel leállítása után 30 másodpercig nyitva tartja a mikrofont, így gyorsabb az egymás utáni átírás. Amíg aktív, ronthatja a Bluetooth-hangminőséget."
@@ -980,10 +984,6 @@
       "light": "Világos",
       "dark": "Sötét"
     }
-  },
-  "squareCorners": {
-    "label": "Szögletes sarkok",
-    "description": "Az összes felületet éles, szögletes sarkokkal jeleníti meg a lekerekítettek helyett."
   },
   "overlay": {
     "transcribing": "Átírás...",

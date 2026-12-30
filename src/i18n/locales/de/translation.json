@@ -477,6 +477,10 @@
         "label": "Experimentelle Funktionen",
         "description": "Experimentelle Funktionen aktivieren, die sich noch in Entwicklung befinden."
       },
+      "squareCorners": {
+        "label": "Eckige Ecken",
+        "description": "Alle Oberflächen der Benutzeroberfläche mit scharfen, eckigen Ecken statt abgerundeten Ecken darstellen."
+      },
       "lazyStreamClose": {
         "label": "Mikrofon zwischen Transkriptionen offen halten",
         "description": "Hält den Mikrofon-Stream nach dem Aufnahmestopp 30 Sekunden lang offen, um die Latenz bei aufeinanderfolgenden Transkriptionen zu verringern. Kann die Bluetooth-Audioqualität beeinträchtigen."
@@ -980,10 +984,6 @@
       "light": "Hell",
       "dark": "Dunkel"
     }
-  },
-  "squareCorners": {
-    "label": "Eckige Ecken",
-    "description": "Alle Oberflächen der Benutzeroberfläche mit scharfen, eckigen Ecken statt abgerundeten Ecken darstellen."
   },
   "overlay": {
     "transcribing": "Transkribiere...",

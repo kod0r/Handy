@@ -477,6 +477,10 @@
         "label": "Deneysel Özellikler",
         "description": "Hala geliştirme aşamasında olan deneysel özellikleri etkinleştir."
       },
+      "squareCorners": {
+        "label": "Köşeli Köşeler",
+        "description": "Tüm arayüz yüzeylerini yuvarlak yerine keskin, köşeli köşelerle gösterir."
+      },
       "lazyStreamClose": {
         "label": "Transkripsiyonlar Arasında Mikrofonu Açık Tut",
         "description": "Kayıt durdurulduktan sonra mikrofon akışını 30 saniye açık tutar, ardışık transkripsiyonlarda gecikmeyi azaltır. Etkinken Bluetooth ses kalitesini düşürebilir."
@@ -980,10 +984,6 @@
       "light": "Açık",
       "dark": "Koyu"
     }
-  },
-  "squareCorners": {
-    "label": "Köşeli Köşeler",
-    "description": "Tüm arayüz yüzeylerini yuvarlak yerine keskin, köşeli köşelerle gösterir."
   },
   "overlay": {
     "transcribing": "Transkribe ediliyor...",

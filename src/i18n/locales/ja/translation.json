@@ -477,6 +477,10 @@
         "label": "実験的な機能",
         "description": "まだ開発中の実験的な機能を有効にします。"
       },
+      "squareCorners": {
+        "label": "角張った四隅",
+        "description": "すべての UI 面を丸みのある角ではなく、鋭い四隅で表示します。"
+      },
       "lazyStreamClose": {
         "label": "文字起こし間でマイクを有効にする",
         "description": "録音停止後マイクを30秒間有効なままにし、連続した文字起こしの遅延を軽減します。Bluetooth 音声品質に影響する場合があります。"
@@ -980,10 +984,6 @@
       "light": "ライト",
       "dark": "ダーク"
     }
-  },
-  "squareCorners": {
-    "label": "角張った四隅",
-    "description": "すべての UI 面を丸みのある角ではなく、鋭い四隅で表示します。"
   },
   "overlay": {
     "transcribing": "文字起こし中…",
