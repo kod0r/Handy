@@ -12,9 +12,9 @@ interface SquareCornersProps {
 export const SquareCorners: React.FC<SquareCornersProps> = React.memo(
   ({ descriptionMode = "tooltip", grouped = false }) => {
     const { t } = useTranslation();
-    const { getSetting, updateSetting, isUpdating } = useSettings();
+    const { squareCornersEnabled, updateSetting, isUpdating } = useSettings();
 
-    const enabled = getSetting("square_corners") ?? false;
+    const enabled = squareCornersEnabled;
 
     const handleChange = (enabled: boolean) => {
       applySquareCorners(enabled);

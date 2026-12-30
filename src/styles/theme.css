@@ -11,6 +11,20 @@
 /* Square corners (accessibility): one switch zeroes every radius — Tailwind
    `rounded-*` utilities, hardcoded overlay borders, and pseudo-element layers
    alike. Set on the document root by `src/lib/utils/theme.ts`. */
+:root {
+  /* Radius tiers for components that opt into tokens. The sweep below stays
+     the catch-all for every other surface. */
+  --handy-radius: 0.5rem;
+  --handy-radius-md: 0.375rem;
+  --handy-radius-full: 9999px;
+}
+
+:root[data-square-corners="true"] {
+  --handy-radius: 0;
+  --handy-radius-md: 0;
+  --handy-radius-full: 0;
+}
+
 :root[data-square-corners="true"] *,
 :root[data-square-corners="true"] *::before,
 :root[data-square-corners="true"] *::after {

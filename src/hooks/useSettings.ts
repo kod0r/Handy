@@ -14,6 +14,7 @@ interface UseSettingsReturn {
   audioDevices: AudioDevice[];
   outputDevices: AudioDevice[];
   audioFeedbackEnabled: boolean;
+  squareCornersEnabled: boolean;
   postProcessModelOptions: Record<string, string[]>;
   updateChecksLocked: boolean | null;
 
@@ -69,6 +70,7 @@ export const useSettings = (): UseSettingsReturn => {
     audioDevices: store.audioDevices,
     outputDevices: store.outputDevices,
     audioFeedbackEnabled: store.settings?.audio_feedback || false,
+    squareCornersEnabled: store.settings?.square_corners ?? false,
     postProcessModelOptions: store.postProcessModelOptions,
     updateChecksLocked: store.updateChecksLocked,
     updateSetting: store.updateSetting,
