@@ -981,6 +981,10 @@
       "dark": "Fosc"
     }
   },
+  "squareCorners": {
+    "label": "Cantonades quadrades",
+    "description": "Mostra totes les superfícies de la interfície amb cantonades quadrades en lloc d'arrodonides."
+  },
   "overlay": {
     "transcribing": "S'està transcrivint...",
     "processing": "S'està processant...",

@@ -981,6 +981,10 @@
       "dark": "Oscuro"
     }
   },
+  "squareCorners": {
+    "label": "Esquinas cuadradas",
+    "description": "Muestra todas las superficies de la interfaz con esquinas rectas en lugar de redondeadas."
+  },
   "overlay": {
     "transcribing": "Transcribiendo...",
     "processing": "Procesando...",

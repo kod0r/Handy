@@ -981,6 +981,10 @@
       "dark": "Donker"
     }
   },
+  "squareCorners": {
+    "label": "Rechte hoeken",
+    "description": "Alle interface-oppervlakken weergeven met scherpe, rechte hoeken in plaats van afgeronde."
+  },
   "overlay": {
     "transcribing": "Transcriberen...",
     "processing": "Verwerken...",

@@ -981,6 +981,10 @@
       "dark": "Gelap"
     }
   },
+  "squareCorners": {
+    "label": "Sudut Persegi",
+    "description": "Tampilkan semua permukaan antarmuka dengan sudut tajam dan persegi alih-alih membulat."
+  },
   "overlay": {
     "transcribing": "Mentranskripsikan...",
     "processing": "Memproses...",

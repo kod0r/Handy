@@ -981,6 +981,10 @@
       "dark": "Scuro"
     }
   },
+  "squareCorners": {
+    "label": "Angoli squadrati",
+    "description": "Mostra tutte le superfici dell'interfaccia con angoli netti e squadrati invece che arrotondati."
+  },
   "overlay": {
     "transcribing": "Trascrizione...",
     "processing": "Elaborazione...",

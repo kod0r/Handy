@@ -1140,6 +1140,18 @@ pub fn change_experimental_enabled_setting(app: AppHandle, enabled: bool) -> Res
 
 #[tauri::command]
 #[specta::specta]
+pub fn change_square_corners_setting(app: AppHandle, enabled: bool) -> Result<(), String> {
+    let mut settings = settings::get_settings(&app);
+    settings.square_corners = enabled;
+    settings::write_settings(&app, settings);
+    // Notify other webviews (the recording overlay) so they can re-apply the
+    // corners live — they own their own document and can't see this one.
+    let _ = app.emit("square-corners-changed", enabled);
+    Ok(())
+}
+
+#[tauri::command]
+#[specta::specta]
 pub fn change_post_process_base_url_setting(
     app: AppHandle,
     provider_id: String,

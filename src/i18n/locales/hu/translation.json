@@ -981,6 +981,10 @@
       "dark": "Sötét"
     }
   },
+  "squareCorners": {
+    "label": "Szögletes sarkok",
+    "description": "Az összes felületet éles, szögletes sarkokkal jeleníti meg a lekerekítettek helyett."
+  },
   "overlay": {
     "transcribing": "Átírás...",
     "processing": "Feldolgozás...",

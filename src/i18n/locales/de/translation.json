@@ -981,6 +981,10 @@
       "dark": "Dunkel"
     }
   },
+  "squareCorners": {
+    "label": "Eckige Ecken",
+    "description": "Alle Oberflächen der Benutzeroberfläche mit scharfen, eckigen Ecken statt abgerundeten Ecken darstellen."
+  },
   "overlay": {
     "transcribing": "Transkribiere...",
     "processing": "Verarbeite...",

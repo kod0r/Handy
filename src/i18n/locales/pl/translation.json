@@ -981,6 +981,10 @@
       "dark": "Ciemny"
     }
   },
+  "squareCorners": {
+    "label": "Prostokątne rogi",
+    "description": "Wyświetlaj wszystkie powierzchnie interfejsu z ostrymi, kwadratowymi rogami zamiast zaokrąglonych."
+  },
   "overlay": {
     "transcribing": "Transkrypcja...",
     "processing": "Przetwarzanie...",

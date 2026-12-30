@@ -981,6 +981,10 @@
       "dark": "Escuro"
     }
   },
+  "squareCorners": {
+    "label": "Cantos quadrados",
+    "description": "Exibe todas as superfícies da interface com cantos retos em vez de arredondados."
+  },
   "overlay": {
     "transcribing": "Transcrevendo...",
     "processing": "Processando...",

@@ -4,8 +4,11 @@ import { platform } from "@tauri-apps/plugin-os";
 import App from "./App";
 import { installCompatShims } from "./lib/compat";
 import {
+  applySquareCorners,
   applyTheme,
+  getStoredSquareCorners,
   getStoredTheme,
+  syncSquareCornersFromSettings,
   syncThemeFromSettings,
 } from "./lib/utils/theme";
 
@@ -18,6 +21,8 @@ document.documentElement.dataset.platform = platform();
 // the wrong palette, then reconcile with the persisted setting once it loads.
 applyTheme(getStoredTheme());
 syncThemeFromSettings();
+applySquareCorners(getStoredSquareCorners());
+syncSquareCornersFromSettings();
 
 // Initialize i18n
 import "./i18n";

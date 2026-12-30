@@ -981,6 +981,10 @@
       "dark": "어둡게"
     }
   },
+  "squareCorners": {
+    "label": "각진 모서리",
+    "description": "모든 인터페이스 표면을 둥근 모서리 대신 날카로운 각진 모서리로 표시합니다."
+  },
   "overlay": {
     "transcribing": "텍스트로 변환 중...",
     "processing": "처리 중...",

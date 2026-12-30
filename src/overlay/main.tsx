@@ -3,8 +3,11 @@ import ReactDOM from "react-dom/client";
 import { listen } from "@tauri-apps/api/event";
 import RecordingOverlay from "./RecordingOverlay";
 import {
+  applySquareCorners,
   applyTheme,
+  getStoredSquareCorners,
   getStoredTheme,
+  syncSquareCornersFromSettings,
   syncThemeFromSettings,
 } from "@/lib/utils/theme";
 import type { Theme } from "@/bindings";
@@ -17,6 +20,11 @@ import "@/i18n";
 applyTheme(getStoredTheme());
 syncThemeFromSettings();
 listen<Theme>("theme-changed", (event) => applyTheme(event.payload));
+applySquareCorners(getStoredSquareCorners());
+syncSquareCornersFromSettings();
+listen<boolean>("square-corners-changed", (event) =>
+  applySquareCorners(event.payload),
+);
 
 // The overlay floats over other apps, so a stray right-click must not open the
 // webview's default menu (Reload, Save as, Print, ...). Kept in dev for Inspect.

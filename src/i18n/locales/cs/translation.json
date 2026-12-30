@@ -981,6 +981,10 @@
       "dark": "Tmavý"
     }
   },
+  "squareCorners": {
+    "label": "Hranaté rohy",
+    "description": "Vykreslí všechny plochy rozhraní s ostrými čtvercovými rohy místo zaoblených."
+  },
   "overlay": {
     "transcribing": "Přepisuji...",
     "processing": "Zpracovávám...",

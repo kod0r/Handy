@@ -981,6 +981,10 @@
       "dark": "Mörkt"
     }
   },
+  "squareCorners": {
+    "label": "Fyrkantiga hörn",
+    "description": "Visar alla gränssnittsytor med skarpa, fyrkantiga hörn istället för rundade."
+  },
   "overlay": {
     "transcribing": "Transkriberar...",
     "processing": "Bearbetar...",

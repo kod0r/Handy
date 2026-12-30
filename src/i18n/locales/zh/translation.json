@@ -981,6 +981,10 @@
       "dark": "深色"
     }
   },
+  "squareCorners": {
+    "label": "方角",
+    "description": "将所有界面表面显示为锐利的方角，而不是圆角。"
+  },
   "overlay": {
     "transcribing": "正在转录...",
     "processing": "处理中...",

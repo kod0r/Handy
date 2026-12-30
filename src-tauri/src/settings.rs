@@ -572,6 +572,9 @@ pub struct AppSettings {
     /// `overlay_position` (position `none` → style `None`).
     #[serde(default = "default_overlay_style")]
     pub overlay_style: OverlayStyle,
+    /// Accessibility: render all UI surfaces with sharp, square corners.
+    #[serde(default = "default_square_corners")]
+    pub square_corners: bool,
 }
 
 fn default_model() -> String {
@@ -633,6 +636,10 @@ fn default_overlay_style() -> OverlayStyle {
     return OverlayStyle::None;
     #[cfg(not(target_os = "linux"))]
     return OverlayStyle::Live;
+}
+
+fn default_square_corners() -> bool {
+    false
 }
 
 fn default_vad_enabled() -> bool {
@@ -1076,6 +1083,7 @@ pub fn get_default_settings() -> AppSettings {
         language_detection: LanguageDetectionMode::default(),
         language_detection_window_secs: default_language_detection_window_secs(),
         overlay_style: default_overlay_style(),
+        square_corners: default_square_corners(),
     }
 }
 

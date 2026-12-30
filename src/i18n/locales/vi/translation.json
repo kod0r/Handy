@@ -981,6 +981,10 @@
       "dark": "Tối"
     }
   },
+  "squareCorners": {
+    "label": "Góc Vuông",
+    "description": "Hiển thị mọi bề mặt giao diện với các góc vuông sắc cạnh thay vì bo tròn."
+  },
   "overlay": {
     "transcribing": "Đang chuyển đổi...",
     "processing": "Đang xử lý...",

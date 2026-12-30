@@ -981,6 +981,10 @@
       "dark": "Mørk"
     }
   },
+  "squareCorners": {
+    "label": "Firkantede hjørner",
+    "description": "Vis alle grænsefladeoverflader med skarpe, firkantede hjørner i stedet for afrundede."
+  },
   "overlay": {
     "transcribing": "Transskriberer...",
     "processing": "Behandler...",

@@ -8,6 +8,15 @@
  * the end; `bun run check:color-fallbacks` verifies it.
  */
 
+/* Square corners (accessibility): one switch zeroes every radius — Tailwind
+   `rounded-*` utilities, hardcoded overlay borders, and pseudo-element layers
+   alike. Set on the document root by `src/lib/utils/theme.ts`. */
+:root[data-square-corners="true"] *,
+:root[data-square-corners="true"] *::before,
+:root[data-square-corners="true"] *::after {
+  border-radius: 0 !important;
+}
+
 :root {
   /* Palette source of truth. Each themed color is defined once as a
      light/dark pair; the active tokens below and the `data-theme` overrides

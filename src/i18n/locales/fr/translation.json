@@ -981,6 +981,10 @@
       "dark": "Sombre"
     }
   },
+  "squareCorners": {
+    "label": "Coins carrés",
+    "description": "Affiche toutes les surfaces de l'interface avec des coins nets et carrés au lieu de coins arrondis."
+  },
   "overlay": {
     "transcribing": "Transcription...",
     "processing": "Traitement...",

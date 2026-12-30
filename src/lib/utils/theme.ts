@@ -61,3 +61,44 @@ export const syncThemeFromSettings = async (): Promise<void> => {
     console.warn("Failed to sync theme from settings:", e);
   }
 };
+
+export const SQUARE_CORNERS_STORAGE_KEY = "handy.square_corners";
+
+/** Toggle square corners on the document root and remember it for next launch. */
+export const applySquareCorners = (enabled: boolean): void => {
+  const root = document.documentElement;
+  if (enabled) {
+    root.dataset.squareCorners = "true";
+  } else {
+    delete root.dataset.squareCorners;
+  }
+  try {
+    localStorage.setItem(
+      SQUARE_CORNERS_STORAGE_KEY,
+      enabled ? "true" : "false",
+    );
+  } catch {
+    // localStorage may be unavailable; AppSettings stays the source of truth.
+  }
+};
+
+/** Read the last-applied square corners flag for synchronous boot application. */
+export const getStoredSquareCorners = (): boolean => {
+  try {
+    return localStorage.getItem(SQUARE_CORNERS_STORAGE_KEY) === "true";
+  } catch {
+    return false;
+  }
+};
+
+/** Apply the persisted square corners flag from AppSettings. */
+export const syncSquareCornersFromSettings = async (): Promise<void> => {
+  try {
+    const result = await commands.getAppSettings();
+    if (result.status === "ok") {
+      applySquareCorners(result.data.square_corners ?? false);
+    }
+  } catch (e) {
+    console.warn("Failed to sync square corners from settings:", e);
+  }
+};

@@ -981,6 +981,10 @@
       "dark": "ダーク"
     }
   },
+  "squareCorners": {
+    "label": "角張った四隅",
+    "description": "すべての UI 面を丸みのある角ではなく、鋭い四隅で表示します。"
+  },
   "overlay": {
     "transcribing": "文字起こし中…",
     "processing": "処理中…",

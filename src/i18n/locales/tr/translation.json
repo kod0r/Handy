@@ -981,6 +981,10 @@
       "dark": "Koyu"
     }
   },
+  "squareCorners": {
+    "label": "Köşeli Köşeler",
+    "description": "Tüm arayüz yüzeylerini yuvarlak yerine keskin, köşeli köşelerle gösterir."
+  },
   "overlay": {
     "transcribing": "Transkribe ediliyor...",
     "processing": "İşleniyor...",
